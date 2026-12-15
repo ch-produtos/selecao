@@ -12,7 +12,7 @@ const products = [
         id: 2,
         title: "Smartwatch Relógio Inteligente Esportivo",
         image: "https://http2.mlstatic.com/D_NQ_NP_2X_601086-MLA105614859580_012026-F.webp",
-        price: "R$ 157,39",
+        price: "R$ 158,39",
         link: "https://meli.la/1S372mf",
         platform: "mercado-livre"
     },
