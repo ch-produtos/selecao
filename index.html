@@ -3,20 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meus Produtos Recomendados</title>
+    <title>Seleção do CH | Achados e Ofertas</title>
+    <!-- Fonte moderna do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Seleção do CH</h1>
-        <p>Confira as melhores ofertas e produtos selecionados!</p>
+    <header class="hero-header">
+        <div class="header-content">
+            <span class="header-badge">🔥 Achadinhos & Ofertas</span>
+            <h1>Seleção do CH</h1>
+            <p>Os melhores produtos escolhidos a dedo com links diretos e seguros.</p>
+        </div>
     </header>
     
     <main>
+        <!-- Barra de Pesquisa e Filtro -->
+        <section class="filters-wrapper">
+            <div class="filters">
+                <div class="search-box">
+                    <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input type="text" id="search-input" placeholder="O que você está procurando hoje?">
+                </div>
+
+                <div class="select-box">
+                    <select id="platform-filter" aria-label="Filtrar por loja">
+                        <option value="all">Todas as Lojas</option>
+                        <option value="mercado-livre">Mercado Livre</option>
+                        <option value="shopee">Shopee</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grade de Produtos -->
         <div id="product-container" class="product-grid">
             <!-- Os produtos serão injetados aqui pelo JavaScript -->
         </div>
     </main>
+
+    <footer class="site-footer">
+        <p>Seleção do CH • Os preços e a disponibilidade podem sofrer alterações nas lojas oficiais.</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
