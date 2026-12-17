@@ -342,6 +342,46 @@ const products = [
         price: "R$ 36,76",
         link: "https://meli.la/1gboHN5",
         platform: "shopee"
+    },
+    {
+        id: 44,
+        title: "Minoxidil 120ml",
+        image: "https://http2.mlstatic.com/D_NQ_NP_2X_708095-MLB112502271131_052026-F-minoxil-barba-cabelo-tonico-crescimento-poderoso-120ml.webp",
+        price: "R$ 26,55",
+        link: "https://meli.la/1KjpXYi",
+        platform: "mercado-livre"
+    },
+    {
+        id: 45,
+        title: "Kit 5 Cuecas Boxer Masculina Adulto Microfibra Forro 100% Algodão Cores Variadas",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mggm6pd3rq4k8d@resize_w450_nl.webp",
+        price: "R$ 27,80",
+        link: "https://s.shopee.com.br/7KzNgIUFLM",
+        platform: "shopee"
+    },
+    {
+        id: 46,
+        title: "Kit 10 ou 24 Cuecas Boxer Masculina de Microfibra Cueca MEN de Microfibra Confortável Cueca Box",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-820mf-mqdoyhay9czk42.webp",
+        price: "R$ 55,25",
+        link: "https://s.shopee.com.br/AKczFpR5HR",
+        platform: "shopee"
+    },
+    {
+        id: 47,
+        title: "Kit 5 Camisetas Poliéster DryFit Masculina Lisa Academia Corrida Casual Esportes Confortável",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-820lt-mrkbzkmiswzq87.webp",
+        price: "R$ 55,99",
+        link: "https://s.shopee.com.br/60U05ug1Yn",
+        platform: "shopee"
+    },
+    {
+        id: 48,
+        title: "Kit 3 e 2 Camiseta Gola Polo Masculina 100% Algodão Cores Basicas Coloridas Camisa Para Homem",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mdda6zfjdq2a8f@resize_w450_nl.webp",
+        price: "R$ 57",
+        link: "https://s.shopee.com.br/5LEJIi0Epn",
+        platform: "shopee"
     }
 ];
 
