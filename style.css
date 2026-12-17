@@ -334,6 +334,7 @@ main {
 }
 
 /* Ajustes para celular */
+/* Ajustes para celular */
 @media (max-width: 600px) {
     .hero-header h1 {
         font-size: 1.9rem;
@@ -341,5 +342,45 @@ main {
 
     .select-box {
         flex: 1 1 100%;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 16px 12px 40px;
+    }
+
+    .image-wrapper {
+        height: 150px;
+        padding: 10px;
+    }
+
+    .platform-badge {
+        top: 8px;
+        right: 8px;
+        font-size: 0.62rem;
+        padding: 3px 7px;
+    }
+
+    .product-info {
+        padding: 12px;
+    }
+
+    .product-title {
+        font-size: 0.85rem;
+        margin-bottom: 10px;
+    }
+
+    .price-block {
+        margin-bottom: 12px;
+    }
+
+    .product-price {
+        font-size: 1.15rem;
+    }
+
+    .btn {
+        padding: 10px;
+        font-size: 0.8rem;
     }
 }
