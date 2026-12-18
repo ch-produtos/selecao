@@ -382,6 +382,334 @@ const products = [
         price: "R$ 57",
         link: "https://s.shopee.com.br/5LEJIi0Epn",
         platform: "shopee"
+    },
+        {
+        id: 49,
+        title: "Principia Kit Protetor Solar Facial Ps-01 Fps60",
+        image: "https://http2.mlstatic.com/D_NQ_NP_690342-MLA120266304738_112026-P.webp",
+        price: "R$ 80,99",
+        link: "https://meli.la/1a3uoZC",
+        platform: "mercado-livre"
+    },
+    {
+        id: 50,
+        title: "Kit 12 Pares Meia Soquete Cano Curto Algodão Anti Chulé",
+        image: "https://http2.mlstatic.com/D_NQ_NP_627422-MLB113777937812_072026-P.webp",
+        price: "R$ 22,89",
+        link: "https://meli.la/327VyE5",
+        platform: "mercado-livre"
+    },
+    {
+        id: 51,
+        title: "Kit 6 Pares Meias Puma De Cano Médio Sport Original Algodão",
+        image: "https://http2.mlstatic.com/D_NQ_NP_906506-MLB109961520833_042026-P.webp",
+        price: "R$ 58,90",
+        link: "https://meli.la/18WU1p9",
+        platform: "mercado-livre"
+    },
+    {
+        id: 52,
+        title: "Mochila masculina Nike Heritage Backpack cor preta",
+        image: "https://http2.mlstatic.com/D_NQ_NP_978443-MLA100057824091_122025-P.webp",
+        price: "R$ 179,99",
+        link: "https://meli.la/1S6QWit",
+        platform: "mercado-livre"
+    },
+    {
+        id: 53,
+        title: "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
+        image: "https://http2.mlstatic.com/D_NQ_NP_811713-MLB111942331663_052026-P.webp",
+        price: "R$ 58,53",
+        link: "https://meli.la/19vguoz",
+        platform: "mercado-livre"
+    },
+    {
+        id: 54,
+        title: "Escova Secadora Taiff Gloss Rose 1200w - Bivolt",
+        image: "https://http2.mlstatic.com/D_NQ_NP_971992-MLA120154253574_112026-P.webp",
+        price: "R$ 181,27",
+        link: "https://meli.la/1atrAGa",
+        platform: "mercado-livre"
+    },
+    {
+        id: 55,
+        title: "Escova Flex De Fitagem Ricca Curls Cachos Mais Definidos Cor Azul E Rosa",
+        image: "https://http2.mlstatic.com/D_NQ_NP_654811-MLA86875939875_062025-P.webp",
+        price: "R$ 31,50",
+        link: "https://meli.la/2DWcJbn",
+        platform: "mercado-livre"
+    },
+    {
+        id: 56,
+        title: "Kit Principia para Rotina de Skincare Pele Sensível com Protetor Solar FPS 60",
+        image: "https://http2.mlstatic.com/D_NQ_NP_761257-MLA108807654621_032026-P.webp",
+        price: "R$ 98,14",
+        link: "https://meli.la/28ePb7e",
+        platform: "mercado-livre"
+    },
+    {
+        id: 57,
+        title: "Principia Kit 2 Gel De Limpeza Facial Gl-01",
+        image: "https://http2.mlstatic.com/D_NQ_NP_608141-MLB121975141792_122026-P.webp",
+        price: "R$ 81,00",
+        link: "https://meli.la/2DHELHo",
+        platform: "mercado-livre"
+    },
+    {
+        id: 58,
+        title: "Principia Kit Hidratação E Proteção Ch-01 + Ps-01 Fps 40 Todo Tipo De Pele Dia/noite",
+        image: "https://http2.mlstatic.com/D_NQ_NP_694892-MLA91869923337_092025-P.webp",
+        price: "R$ 68,89",
+        link: "https://meli.la/2n25Hj6",
+        platform: "mercado-livre"
+    },
+    {
+        id: 59,
+        title: "Cadeira Gamer Lancer Preta e Branca Healer",
+        image: "https://http2.mlstatic.com/D_NQ_NP_951583-MLA105697862101_012026-P.webp",
+        price: "R$ 499",
+        link: "https://meli.la/2MgY3qZ",
+        platform: "mercado-livre"
+    },
+    {
+        id: 60,
+        title: "Cadeira Gamer Lancer Preta Healer",
+        image: "https://http2.mlstatic.com/D_NQ_NP_986648-MLA105118436464_012026-P.webp",
+        price: "R$ 489,90",
+        link: "https://meli.la/1sDc6AN",
+        platform: "mercado-livre"
+    },
+    {
+        id: 61,
+        title: "Body Splash Wepink Obsessed Original 200ml",
+        image: "https://http2.mlstatic.com/D_NQ_NP_973909-MLU72728922048_112023-P.webp",
+        price: "R$ 48,07",
+        link: "https://meli.la/1kfnr4D",
+        platform: "mercado-livre"
+    },
+    {
+        id: 62,
+        title: "Perfume Obsessed 100ml - Wepink",
+        image: "https://http2.mlstatic.com/D_NQ_NP_805405-MLU72637292885_112023-P.webp",
+        price: "R$ 147,25",
+        link: "https://meli.la/2YtdhWf",
+        platform: "mercado-livre"
+    },
+    {
+        id: 63,
+        title: "Loção Hidratante Corporal 3 Ceramidas Hidratação 120h CeraVe 473ml",
+        image: "https://http2.mlstatic.com/D_NQ_NP_721850-MLA120005044179_102026-P.webp",
+        price: "R$ 88,99",
+        link: "https://meli.la/12wfWWH",
+        platform: "mercado-livre"
+    },
+    {
+        id: 64,
+        title: "Creme Hidratante Facial Corporal Pele Seca 3 Ceramidas CeraVe 454g",
+        image: "https://http2.mlstatic.com/D_NQ_NP_769482-MLA118143543046_102026-P.webp",
+        price: "R$ 96,93",
+        link: "https://meli.la/1YZqSvP",
+        platform: "mercado-livre"
+    },
+    {
+        id: 65,
+        title: "Creme Hidratante Facial Corporal Pele Seca 3 Ceramidas CeraVe 50g",
+        image: "https://http2.mlstatic.com/D_NQ_NP_842508-MLA118143547398_102026-P.webp",
+        price: "R$ 35,30",
+        link: "https://meli.la/2Fxu7TY",
+        platform: "mercado-livre"
+    },
+    {
+        id: 66,
+        title: "KERASTASE Óleo Capilar ReCARGA Cabelos Tingidos L'huile Chroma Absolu 75ml",
+        image: "https://http2.mlstatic.com/D_NQ_NP_603379-MLA99927879879_112025-P.webp",
+        price: "R$ 322",
+        link: "https://meli.la/2vheTEb",
+        platform: "mercado-livre"
+    },
+    {
+        id: 67,
+        title: "Kérastase Curl Manifesto Creme De Jour Fondamentale, Cabelo Cacheado e Encaracolado, 150ml",
+        image: "https://http2.mlstatic.com/D_NQ_NP_798093-MLA99846731287_112025-P.webp",
+        price: "R$ 256,86",
+        link: "https://meli.la/1h64nQG",
+        platform: "mercado-livre"
+    },
+    {
+        id: 68,
+        title: "Espelho Redondo de vidro com Led  frio e quente Moderno",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mjbmymaln7r72f",
+        price: "R$ 31,90 - R$ 119,90",
+        link: "https://s.shopee.com.br/3VmgkDoEDD",
+        platform: "shopee"
+    },
+    {
+        id: 69,
+        title: "13 TWS Sem Fio Bluetooth 5.0 Air Pro 3 Fone De Ouvido Esportivo Com Microfone MING",
+        image: "https://down-br.img.susercontent.com/file/sg-11134201-822xm-mo9xwm3n5zwscd",
+        price: "R$ 20,99 - R$ 22,99",
+        link: "https://s.shopee.com.br/6L6s7Spph5",
+        platform: "shopee"
+    },
+    {
+        id: 70,
+        title: "Mini Processador Triturador Sem Fio Elétrico 250ML De Alimentos Para Legumes Alho Gengibre",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-820mg-mnxpmvljjwucb8",
+        price: "R$ 22,99",
+        link: "https://s.shopee.com.br/6L6s7TpZAm",
+        platform: "shopee"
+    },
+    {
+        id: 71,
+        title: "Fone Bluetooth Sem Fio De Ouvido  P9 TWS Macaron Headphone Fone de Ouvido  Envio Imediato",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lomqjeb9ouk2cc",
+        price: "R$ 22,99 - R$ 62,99",
+        link: "https://s.shopee.com.br/AKd0srzrP0",
+        platform: "shopee"
+    },
+    {
+        id: 72,
+        title: "Mini Umidificador Difusor Aromatizador Egg Portátil Usb Led Aromatizador De Ambiente Purificador De Ar Casa Escritório",
+        image: "https://down-br.img.susercontent.com/file/sg-11134201-825am-mr8dslz05zpd88",
+        price: "R$ 17,99 - R$ 18,99",
+        link: "https://s.shopee.com.br/AKd0ssz2nT",
+        platform: "shopee"
+    },
+    {
+        id: 73,
+        title: "Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mc83lzgst4gw71",
+        price: "R$ 97,85",
+        link: "https://s.shopee.com.br/1BOly4KLWW",
+        platform: "shopee"
+    },
+    {
+        id: 74,
+        title: "Maquina De Barbear e Aparador Pelos Elétrico 3 Em 1",
+        image: "https://down-br.img.susercontent.com/file/04527aa2d9d6a2e8d2b68d715f079947",
+        price: "R$ 39,49",
+        link: "https://s.shopee.com.br/7fcFi1hzw9",
+        platform: "shopee"
+    },
+    {
+        id: 75,
+        title: "Espremedor Elétrico Laranja Limão Frutas Fazer Sucos Recarregável Usb Cozinha",
+        image: "https://down-br.img.susercontent.com/file/sg-11134201-8259f-msgkvfvn2sju02",
+        price: "R$ 51,99",
+        link: "https://s.shopee.com.br/2qWzxCYJcl",
+        platform: "shopee"
+    },
+    {
+        id: 76,
+        title: "Mangueira Jardim Reforçada Trançada Completa 05/10/15/20/25/30/35/50 Metros",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-820m5-mldkkkytkpona7",
+        price: "R$ 33,90",
+        link: "https://s.shopee.com.br/9AR3UrwGaF",
+        platform: "shopee"
+    },
+    {
+        id: 77,
+        title: "Mangueira de Jardim Trançada 3 Camadas de 05 a 40 Metros Pronta para Uso.",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-820lg-mu77tas6d81v65",
+        price: "R$ 39,99",
+        link: "https://s.shopee.com.br/4LLnk1vvOu",
+        platform: "shopee"
+    },
+    {
+        id: 78,
+        title: "Tapete Passadeira Corredor Quarto Sala Felpudo Várias Cores E Tamanhos",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-820lf-mtz1sta57xtt5c",
+        price: "R$ 15,90 - R$ 59,90",
+        link: "https://s.shopee.com.br/3VmgkWTM0G",
+        platform: "shopee"
+    },
+    {
+        id: 79,
+        title: "Mangueira de Jardim Anti-Torção e Anti-Dobras de 5 a 50 Metros",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-820m3-mrt3kajsc2kmc8",
+        price: "R$ 30,98",
+        link: "https://s.shopee.com.br/1LiCAaIvew",
+        platform: "shopee"
+    },
+    {
+        id: 80,
+        title: "Kit 2 Mesa de Cabeceira Retrô Compacta com Nicho para Quarto Casal ou Solteiro Palma",
+        image: "https://down-br.img.susercontent.com/file/sg-11134201-7rd6k-lv8yit7piy8947",
+        price: "R$ 48,90",
+        link: "https://s.shopee.com.br/qlvZgkgoN",
+        platform: "shopee"
+    },
+    {
+        id: 81,
+        title: "Jogo Copos Canelado e  Taças Versalhes Clear Jogo Com 6 ou 12 Peças",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-820m0-mly1cwpgteroac",
+        price: "R$ 31,44",
+        link: "https://s.shopee.com.br/3LTGYIo2HH",
+        platform: "shopee"
+    },
+    {
+        id: 82,
+        title: "Cortina PREMIUM 3,00x2,50 - Decoração Para Quarto, Sala & Escritório Janela Inteira Ótimo Caimento",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-820l8-mp5iog93d5hibf",
+        price: "R$ 37,49",
+        link: "https://s.shopee.com.br/4B2NXsIqCO",
+        platform: "shopee"
+    },
+    {
+        id: 83,
+        title: "Kit 05 Escova Raquete Flex Escova Mágica e Polvo Massageador de Silicone Touca de Cetim Beauty Flash",
+        image: "https://down-br.img.susercontent.com/file/sg-11134201-822xr-mo8c5nfwkh6q4c",
+        price: "R$ 24,90 - R$ 28,90",
+        link: "https://s.shopee.com.br/4VfDwYY2KO",
+        platform: "shopee"
+    },
+    {
+        id: 84,
+        title: "Carregador 168w  Para Celular Com Type C Tipo C",
+        image: "https://down-br.img.susercontent.com/file/sg-11134201-7rdx6-mcrf8b13w0qfda",
+        price: "R$ 25,88 - R$ 30,99",
+        link: "https://s.shopee.com.br/4fye8soSWp",
+        platform: "shopee"
+    },
+    {
+        id: 85,
+        title: "Jogo de 4 a 6 Taças de Vidro Diamond Cores Transparente Ambar Furta Cor Verde Azul Fume Bico De Jaca 330ml",
+        image: "https://down-br.img.susercontent.com/file/sg-11134201-7rbm4-lqqc9g8sb9uq05",
+        price: "R$ 30,94 - R$ 48,95",
+        link: "https://s.shopee.com.br/5VXl8RbkSY",
+        platform: "shopee"
+    },
+    {
+        id: 86,
+        title: "Touca de Cetim Dupla Face Ajustável + xuxinha",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m9q2klv05eki6b",
+        price: "R$ 10,00",
+        link: "https://s.shopee.com.br/6L6s7zkxTX",
+        platform: "shopee"
+    },
+    {
+        id: 87,
+        title: "Kit Tapete Banheiro 3 Peças Pelo Baixo 100 Algodão Antiderrapante Felpudo",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-820me-mrkdjril5ddxaa",
+        price: "R$ 26,99",
+        link: "https://s.shopee.com.br/2gDZlKk2eP",
+        platform: "shopee"
+    },
+    {
+        id: 88,
+        title: "Verde/Roxo/Branco Bomba Elétrica De Galão Universal Com Carregamento USB Para Galão Garrafão De Água Promoção",
+        image: "https://down-br.img.susercontent.com/file/sg-11134201-825az-mwbi4l8uxa8gb7",
+        price: "R$ 19,59 - R$ 39,90",
+        link: "https://s.shopee.com.br/4VfDwjBrB7",
+        platform: "shopee"
+    },
+    {
+        id: 89,
+        title: "Cabeceira Modular + Painel Ripado MDF Para Cama Box Casal King Queen",
+        image: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mhqba8eq6lfnfc",
+        price: "R$ 27,89",
+        link: "https://s.shopee.com.br/AAJahFEG5X",
+        platform: "shopee"
     }
 ];
 
